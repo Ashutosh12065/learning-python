@@ -41,7 +41,7 @@ class CircularDoublyLinkedList():
                 break
         print()
         
-    def insertion_at_beginning(self,,data):
+    def insertion_at_beginning(self,data):
         node = Node(data)
         if self.is_empty():
             self.head = self.tail = node
