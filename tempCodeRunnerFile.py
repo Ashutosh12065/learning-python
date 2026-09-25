@@ -1,1 +1,2 @@
-numbers
+
+        print(f'Popped element: {popped}')
